@@ -1,0 +1,31 @@
+id,name,email,salary
+10, John Doe ,JOHN@EMAIL.COM,60000
+2,Jane Smith,jane@email.com,55000
+35,Alice Brown,,70000
+7,Bob Taylor,bob@email.com,-45000
+15,Chris Green,chris@email.com,abc
+100,   Diana White   ,DIANA@EMAIL.COM,80000
+42,,no_name@email.com,50000
+8,Emily Stone,emily@email,62000
+3,Frank Moore,frank@email.com,0
+17,Grace Lee, grace@email.com ,72000
+9,Helen King,HELEN@EMAIL.COM,  67000
+22,Ian Scott,ian@email.com,59000
+22,Ian Scott Duplicate,ian2@email.com,59000
+5,Jack Hill,jack@email.com,48000
+60,Karen Young,NULL,53000
+1,Liam Adams,liam@email.com,91000
+88,Mia Clark,mia@email.com, 45000
+19,Noah Walker,noah@email.com,100000
+11,Olivia Hall,olivia@email.com,-1
+50,Paul Allen,paul@email,65000
+27,Quinn Baker,quinn@email.com,
+14,Rachel Carter,rachel@email.com,57000
+6,Sam Turner,sam@email.com,not_available
+90,Tina Evans,tina@email.com,72000
+13,Uma Foster,uma@email.com,30000
+4,Victor Gray,victor@email.com,80000
+70,Wendy Harris,wendy@email.com,100
+33,Xavier Lee,xavier@email.com,  0
+21,Yara Nelson,yara@email.com,75000
+18,Zack Owen,zack@email.com,85000

@@ -1,0 +1,19 @@
+source:
+  type: csv
+  path: data/employees.csv
+  api_url: https://dummyjson.com/users
+
+validation:
+  required_fields:
+    - id
+    - name
+    - email
+    - salary
+
+storage:
+  type: file
+  output_path: output/cleaned.csv
+  mode: w
+
+logging:
+  level: INFO
